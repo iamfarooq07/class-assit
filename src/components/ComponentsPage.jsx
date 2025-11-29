@@ -2,8 +2,7 @@ import { Link } from "react-router-dom";
 
 function ComponentsPage() {
   return (
-    <div className="p-6 space-y-6 bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-all">
-
+    <div className="p-6 space-y-6 h-screen bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-all">
       {/* BACK TO HOME */}
       <Link to="/">
         <h1 className="m-5 font-semibold hover:text-blue-500 dark:hover:text-blue-400 cursor-pointer">
@@ -12,6 +11,13 @@ function ComponentsPage() {
       </Link>
 
       {/* SECTION 2 — STATS CARDS */}
+      <div className="px-2 py-4">
+        <h1 className="my-4 text-4xl font-bold">Component Page</h1>
+        <p className="text-lg mt-3 text-gray-100">
+          This page showcases reusable UI components such as cards, buttons, and
+          input fields used throughout the dashboard.
+        </p>
+      </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="p-5 rounded-xl text-white shadow bg-gradient-to-r from-cyan-500 to-blue-500 dark:from-gray-700 dark:to-gray-900">
           <p className="text-sm text-white/80">Users</p>
@@ -31,7 +37,9 @@ function ComponentsPage() {
 
       {/* SECTION 3 — BUTTONS SHOWCASE */}
       <div className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow">
-        <h2 className="text-lg font-semibold text-gray-800 dark:text-gray-100">Buttons</h2>
+        <h2 className="text-lg font-semibold text-gray-800 dark:text-gray-100">
+          Buttons
+        </h2>
         <p className="text-gray-500 dark:text-gray-300 text-sm mt-1">
           A few commonly used buttons inside the dashboard.
         </p>
@@ -56,19 +64,6 @@ function ComponentsPage() {
       </div>
 
       {/* INPUT FIELD */}
-      <div className="bg-white dark:bg-gray-800 p-6 rounded-xl shadow">
-        <h2 className="text-lg font-semibold text-gray-800 dark:text-gray-100">Input Field</h2>
-        <p className="text-gray-500 dark:text-gray-300 text-sm mt-1">
-          Example of a reusable input box.
-        </p>
-
-        <input
-          type="text"
-          placeholder="Type something..."
-          className="mt-4 w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 dark:bg-gray-700 dark:text-white focus:ring-2 focus:ring-blue-500 focus:outline-none"
-        />
-      </div>
-
     </div>
   );
 }

@@ -2,11 +2,10 @@ import { Link } from "react-router-dom";
 
 function About() {
   return (
-    // <div className="w-screen h-screen">
-    <div className="min-h-screen w-screen dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-all">
+    <div className="min-h-screen dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-all">
       {/* BACK TO HOME */}
       <Link to="/">
-        <h1 className="m-5 font-semibold hover:text-blue-500 dark:hover:text-blue-400 cursor-pointer">
+        <h1 className="p-5 font-semibold hover:text-blue-500 dark:hover:text-blue-400 cursor-pointer">
           Back To Home
         </h1>
       </Link>
@@ -18,7 +17,9 @@ function About() {
             About Us
           </h1>
           <p className="text-gray-500 dark:text-gray-300 text-sm mt-1">
-            Learn more about our dashboard, mission and team.
+            {/* Learn more about our dashboard, mission and team. */}
+            This dashboard project is created by Muhammad Farooq, a frontend
+            developer passionate about building modern and interactive UIs.
           </p>
         </div>
 
@@ -48,28 +49,30 @@ function About() {
             <div className="p-5 bg-gradient-to-r from-blue-500 to-indigo-500 dark:from-gray-700 dark:to-gray-900 text-white rounded-xl shadow transition-all">
               <h3 className="text-lg font-bold">Our Mission</h3>
               <p className="text-white/80 mt-2 text-sm">
-                To deliver simple and powerful UI dashboards for everyone.
+                To create fast, modern, and user-friendly dashboards that help
+                users manage data effortlessly.
               </p>
             </div>
 
             <div className="p-5 bg-gradient-to-r from-purple-500 to-pink-500 dark:from-gray-600 dark:to-gray-800 text-white rounded-xl shadow transition-all">
               <h3 className="text-lg font-bold">Our Vision</h3>
               <p className="text-white/80 mt-2 text-sm">
-                Making data more accessible and visually beautiful.
+                To deliver a seamless data experience through clean design and
+                powerful UI components.
               </p>
             </div>
 
             <div className="p-5 bg-gradient-to-r from-green-500 to-emerald-500 dark:from-gray-600 dark:to-gray-800 text-white rounded-xl shadow transition-all">
               <h3 className="text-lg font-bold">Our Values</h3>
               <p className="text-white/80 mt-2 text-sm">
-                Clean UI • Performance • Simplicity • Innovation
+                Quality UI • Performance Focus • Simple Workflows • Modern
+                Technology
               </p>
             </div>
           </div>
         </div>
       </div>
     </div>
-    // </div>
   );
 }
 
